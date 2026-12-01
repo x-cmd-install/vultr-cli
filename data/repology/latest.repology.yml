@@ -1,3 +1,109 @@
+- repo: nix_stable_24_11
+  srcname: vultr-cli
+  visiblename: vultr-cli
+  version: 3.4.0
+  origversion: null
+  status: outdated
+  summary: Official command line tool for Vultr services
+  maintainers:
+    - brightone@protonmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_05
+  srcname: vultr-cli
+  visiblename: vultr-cli
+  version: 3.4.0
+  origversion: null
+  status: outdated
+  summary: Official command line tool for Vultr services
+  maintainers:
+    - brightone@protonmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_11
+  srcname: vultr-cli
+  visiblename: vultr-cli
+  version: 3.8.0
+  origversion: null
+  status: outdated
+  summary: Official command line tool for Vultr services
+  maintainers:
+    - brightone@protonmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_05
+  srcname: vultr-cli
+  visiblename: vultr-cli
+  version: 3.10.0
+  origversion: null
+  status: outdated
+  summary: Official command line tool for Vultr services
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - Apache-2.0
+- repo: nix_unstable
+  srcname: vultr-cli
+  visiblename: vultr-cli
+  version: 3.11.0
+  origversion: null
+  status: newest
+  summary: Official command line tool for Vultr services
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: vultr-cli
+  binname: vultr-cli
+  visiblename: vultr-cli
+  version: 3.11.0
+  origversion: 3.11.0-1
+  status: newest
+  summary: Official command line tool for Vultr services
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_24_05
+  srcname: vultr-cli
+  visiblename: vultr-cli
+  version: 3.1.0
+  origversion: null
+  status: outdated
+  summary: Official command line tool for Vultr services
+  maintainers:
+    - brightone@protonmail.com
+  licenses:
+    - Apache-2.0
+- repo: homebrew
+  srcname: vultr-cli
+  visiblename: vultr-cli
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Command-line tool for Vultr services
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: vultr-cli
+  binname: vultr-cli
+  visiblename: vultr-cli
+  version: 3.11.0
+  origversion: 3.11.0-1
+  status: newest
+  summary: Official command line tool for Vultr services
+  licenses:
+    - Apache-2.0
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: vultr-cli
+  binname: vultr-cli
+  visiblename: vultr-cli
+  version: 3.11.0
+  origversion: 3.11.0-1
+  status: newest
+  summary: Official command line tool for Vultr services
+  licenses:
+    - Apache-2.0
 - repo: arch
   subrepo: extra
   srcname: vultr-cli
@@ -23,40 +129,6 @@
   origversion: null
   status: newest
   summary: A command-line interface for Vultr.
-- repo: fedora_39
-  subrepo: release
-  srcname: vultr-cli
-  binnames:
-    - vultr-cli
-    - golang-github-vultr-cli-devel
-    - vultr-cli-debuginfo
-    - vultr-cli-debugsource
-  visiblename: vultr-cli
-  version: 2.18.0
-  origversion: 2.18.0-2.fc39
-  status: legacy
-  summary: Official command line tool for Vultr services
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: updates
-  srcname: vultr-cli
-  binnames:
-    - vultr-cli
-    - golang-github-vultr-cli-devel
-    - vultr-cli-debuginfo
-    - vultr-cli-debugsource
-  visiblename: vultr-cli
-  version: 2.21.0
-  origversion: 2.21.0-1.fc39
-  status: outdated
-  summary: Official command line tool for Vultr services
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: vultr-cli
@@ -223,112 +295,6 @@
   origversion: null
   status: newest
   summary: Command-line tool for Vultr services
-- repo: homebrew
-  srcname: vultr-cli
-  visiblename: vultr-cli
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Command-line tool for Vultr services
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: vultr-cli
-  binname: vultr-cli
-  visiblename: vultr-cli
-  version: 3.11.0
-  origversion: 3.11.0-1
-  status: newest
-  summary: Official command line tool for Vultr services
-  licenses:
-    - Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: vultr-cli
-  binname: vultr-cli
-  visiblename: vultr-cli
-  version: 3.11.0
-  origversion: 3.11.0-1
-  status: newest
-  summary: Official command line tool for Vultr services
-  licenses:
-    - Apache-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: vultr-cli
-  binname: vultr-cli
-  visiblename: vultr-cli
-  version: 3.11.0
-  origversion: 3.11.0-1
-  status: newest
-  summary: Official command line tool for Vultr services
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_24_05
-  srcname: vultr-cli
-  visiblename: vultr-cli
-  version: 3.1.0
-  origversion: null
-  status: outdated
-  summary: Official command line tool for Vultr services
-  maintainers:
-    - brightone@protonmail.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_24_11
-  srcname: vultr-cli
-  visiblename: vultr-cli
-  version: 3.4.0
-  origversion: null
-  status: outdated
-  summary: Official command line tool for Vultr services
-  maintainers:
-    - brightone@protonmail.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: vultr-cli
-  visiblename: vultr-cli
-  version: 3.4.0
-  origversion: null
-  status: outdated
-  summary: Official command line tool for Vultr services
-  maintainers:
-    - brightone@protonmail.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: vultr-cli
-  visiblename: vultr-cli
-  version: 3.8.0
-  origversion: null
-  status: outdated
-  summary: Official command line tool for Vultr services
-  maintainers:
-    - brightone@protonmail.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_26_05
-  srcname: vultr-cli
-  visiblename: vultr-cli
-  version: 3.10.0
-  origversion: null
-  status: outdated
-  summary: Official command line tool for Vultr services
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - Apache-2.0
-- repo: nix_unstable
-  srcname: vultr-cli
-  visiblename: vultr-cli
-  version: 3.11.0
-  origversion: null
-  status: newest
-  summary: Official command line tool for Vultr services
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - Apache-2.0
 - repo: openbsd
   srcname: sysutils/vultr-cli
   binname: vultr-cli
