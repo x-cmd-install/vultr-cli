@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 828,
       "digest": "sha256:d873b998a620f5bcb0298d61ba6f253e253de288479826acf642d0308986a266",
-      "download_count": 94,
+      "download_count": 124,
       "created_at": "2026-12-01T20:02:17Z",
       "updated_at": "2026-12-01T20:02:18Z",
       "browser_download_url": "https://github.com/vultr/vultr-cli/releases/download/v3.12.0/vultr-cli_v3.12.0_checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 4026980,
       "digest": "sha256:18f33787c77caea7df3509237c52b991ea900295abc1f091483452f52bda7968",
-      "download_count": 190,
+      "download_count": 250,
       "created_at": "2026-12-01T20:02:16Z",
       "updated_at": "2026-12-01T20:02:17Z",
       "browser_download_url": "https://github.com/vultr/vultr-cli/releases/download/v3.12.0/vultr-cli_v3.12.0_linux_amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3620474,
       "digest": "sha256:9cac36ad8ff8e8ef3dc7aad959b520bcbe537f76f0461b608ced68285fe643b9",
-      "download_count": 20,
+      "download_count": 24,
       "created_at": "2026-12-01T20:02:15Z",
       "updated_at": "2026-12-01T20:02:16Z",
       "browser_download_url": "https://github.com/vultr/vultr-cli/releases/download/v3.12.0/vultr-cli_v3.12.0_linux_arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 3766654,
       "digest": "sha256:8ffe0bf3cfc825c9fa9f768ebd470d0959c4e563cafc4066ee7ed9e6a60ceaed",
-      "download_count": 115,
+      "download_count": 133,
       "created_at": "2026-12-01T20:02:16Z",
       "updated_at": "2026-12-01T20:02:17Z",
       "browser_download_url": "https://github.com/vultr/vultr-cli/releases/download/v3.12.0/vultr-cli_v3.12.0_macOs_arm64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 4159486,
       "digest": "sha256:72147e9bada45526e7ff3a66130fa1bf0c344d8ddbd03a4e3e36591bc933bdcb",
-      "download_count": 48,
+      "download_count": 65,
       "created_at": "2026-12-01T20:02:15Z",
       "updated_at": "2026-12-01T20:02:16Z",
       "browser_download_url": "https://github.com/vultr/vultr-cli/releases/download/v3.12.0/vultr-cli_v3.12.0_windows_amd64.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 3689154,
       "digest": "sha256:afbead78a0a1f6aaa04165a60f05ca003b174d5e3cb86b9622696cbcf115cd2e",
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2026-12-01T20:02:15Z",
       "updated_at": "2026-12-01T20:02:16Z",
       "browser_download_url": "https://github.com/vultr/vultr-cli/releases/download/v3.12.0/vultr-cli_v3.12.0_windows_arm64.zip"
