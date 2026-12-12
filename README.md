@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 568 · **Forks**: 89 · **Open issues**: 100 · **Contributors**: 42
+- **Stars**: 567 · **Forks**: 89 · **Open issues**: 100 · **Contributors**: 42
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 13 | 0 | 0 | 0 | 14 |
-| last60d | 2026-10-12 | 1 | 17 | 0 | 0 | 0 | 19 |
-| 90d | 2026-09-12 | 1 | 17 | 0 | 0 | 0 | 19 |
-| last180d | 2026-06-14 | 2 | 24 | 0 | 2 | 0 | 24 |
-| 360d | 2025-12-16 | 4 | 49 | 0 | 4 | 0 | 50 |
-| last720d | 2024-12-21 | 8 | 104 | 0 | 11 | 2 | 109 |
+| 30d | 2026-11-12 | 1 | 13 | 0 | 0 | 0 | 14 |
+| last60d | 2026-10-13 | 1 | 17 | 0 | 0 | 0 | 19 |
+| 90d | 2026-09-13 | 1 | 17 | 0 | 0 | 0 | 19 |
+| last180d | 2026-06-15 | 2 | 24 | 0 | 2 | 0 | 24 |
+| 360d | 2025-12-17 | 4 | 49 | 0 | 4 | 0 | 50 |
+| last720d | 2024-12-22 | 8 | 104 | 0 | 11 | 2 | 109 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for vultr-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:40:07Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:18:35Z._
