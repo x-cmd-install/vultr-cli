@@ -1,3 +1,14 @@
+- repo: arch
+  subrepo: extra
+  srcname: vultr-cli
+  binname: vultr-cli
+  visiblename: vultr-cli
+  version: 3.11.0
+  origversion: 3.11.0-1
+  status: outdated
+  summary: Official command line tool for Vultr services
+  licenses:
+    - Apache-2.0
 - repo: chocolatey
   binname: vultr-cli
   visiblename: Vultr CLI
@@ -12,57 +23,6 @@
   origversion: null
   status: newest
   summary: A command-line interface for Vultr.
-- repo: homebrew
-  srcname: vultr-cli
-  visiblename: vultr-cli
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Command-line tool for Vultr services
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: vultr-cli
-  binname: vultr-cli
-  visiblename: vultr-cli
-  version: 3.11.0
-  origversion: 3.11.0-1
-  status: outdated
-  summary: Official command line tool for Vultr services
-  licenses:
-    - Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: vultr-cli
-  binname: vultr-cli
-  visiblename: vultr-cli
-  version: 3.11.0
-  origversion: 3.11.0-1
-  status: outdated
-  summary: Official command line tool for Vultr services
-  licenses:
-    - Apache-2.0
-- repo: arch
-  subrepo: extra
-  srcname: vultr-cli
-  binname: vultr-cli
-  visiblename: vultr-cli
-  version: 3.11.0
-  origversion: 3.11.0-1
-  status: outdated
-  summary: Official command line tool for Vultr services
-  licenses:
-    - Apache-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: vultr-cli
-  binname: vultr-cli
-  visiblename: vultr-cli
-  version: 3.11.0
-  origversion: 3.11.0-1
-  status: outdated
-  summary: Official command line tool for Vultr services
-  licenses:
-    - Apache-2.0
 - repo: fedora_40
   subrepo: release
   srcname: vultr-cli
@@ -146,19 +106,6 @@
     - Apache-2.0 AND BSD-3-Clause AND MIT AND MPL-2.0
   categories:
     - Unspecified
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: vultr-cli
-  binname: vultr-cli
-  visiblename: vultr-cli
-  version: 3.12.0
-  origversion: 3.12.0_1
-  status: newest
-  summary: Official command line tool for Vultr services
-  maintainers:
-    - bachiralfa@gmail.com
-  licenses:
-    - Apache-2.0
 - repo: fedora_43
   subrepo: release
   srcname: vultr-cli
@@ -242,6 +189,46 @@
   origversion: null
   status: newest
   summary: Command-line tool for Vultr services
+- repo: homebrew
+  srcname: vultr-cli
+  visiblename: vultr-cli
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Command-line tool for Vultr services
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: vultr-cli
+  binname: vultr-cli
+  visiblename: vultr-cli
+  version: 3.11.0
+  origversion: 3.11.0-1
+  status: outdated
+  summary: Official command line tool for Vultr services
+  licenses:
+    - Apache-2.0
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: vultr-cli
+  binname: vultr-cli
+  visiblename: vultr-cli
+  version: 3.11.0
+  origversion: 3.11.0-1
+  status: outdated
+  summary: Official command line tool for Vultr services
+  licenses:
+    - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: vultr-cli
+  binname: vultr-cli
+  visiblename: vultr-cli
+  version: 3.11.0
+  origversion: 3.11.0-1
+  status: outdated
+  summary: Official command line tool for Vultr services
+  licenses:
+    - Apache-2.0
 - repo: nix_stable_24_05
   srcname: vultr-cli
   visiblename: vultr-cli
@@ -348,7 +335,7 @@
   binname: vultr-cli
   visiblename: net/vultr-cli
   version: 2.20.0
-  origversion: 2.20.0nb30
+  origversion: 2.20.0nb31
   status: outdated
   summary: Official command line tool for Vultr services
   maintainers:
@@ -360,10 +347,23 @@
   binname: vultr-cli
   visiblename: net/vultr-cli
   version: 2.20.0
-  origversion: 2.20.0nb31
+  origversion: 2.20.0nb32
   status: outdated
   summary: Official command line tool for Vultr services
   maintainers:
     - pkgsrc-users@netbsd.org
   categories:
     - net
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: vultr-cli
+  binname: vultr-cli
+  visiblename: vultr-cli
+  version: 3.12.0
+  origversion: 3.12.0_1
+  status: newest
+  summary: Official command line tool for Vultr services
+  maintainers:
+    - bachiralfa@gmail.com
+  licenses:
+    - Apache-2.0
