@@ -24,16 +24,6 @@ x install vultr-cli
 | Sh | 4 | 1 | 1 | 1 |
 | Markdown | 0 | 881 | 262 | 3 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **3.4 / 10**
-
-评分最低的几项:
-
-- **Code-Review** (2/10) — Found 6/28 approved changesets -- score normalized to 2
-- **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/vultr/vultr-cli>
@@ -57,12 +47,12 @@ x install vultr-cli
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 8 | 1 | 0 | 0 | 4 |
-| last60d | 2026-10-22 | 1 | 16 | 1 | 0 | 0 | 15 |
-| 90d | 2026-09-22 | 1 | 17 | 1 | 0 | 0 | 19 |
-| last180d | 2026-06-24 | 2 | 24 | 1 | 2 | 0 | 24 |
-| 360d | 2025-12-26 | 4 | 49 | 1 | 4 | 0 | 50 |
-| last720d | 2024-12-31 | 8 | 104 | 1 | 11 | 2 | 109 |
+| 30d | 2026-11-22 | 1 | 8 | 1 | 0 | 0 | 4 |
+| last60d | 2026-10-23 | 1 | 15 | 1 | 0 | 0 | 15 |
+| 90d | 2026-09-23 | 1 | 17 | 1 | 0 | 0 | 19 |
+| last180d | 2026-06-25 | 2 | 24 | 1 | 2 | 0 | 24 |
+| 360d | 2025-12-27 | 4 | 49 | 1 | 4 | 0 | 50 |
+| last720d | 2025-01-01 | 8 | 104 | 1 | 11 | 2 | 109 |
 
 ## Release 资产
 
@@ -87,4 +77,4 @@ vultr-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T06:18:20Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T07:00:02Z._
